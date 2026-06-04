@@ -1,0 +1,192 @@
+﻿@page
+@model ВАШ_ПРОЕКТ.Pages.IndexModel
+
+@{
+    ViewData["Title"] = "НИК Когнитивной Психологии";
+}
+
+<!-- Главный контейнер перформа нса -->
+<div class="text-center performance-container" id="experiment">
+
+
+    <div class="system-status">[ СТАТУС СИСТЕМЫ: ОБНАРУЖЕНА УГРОЗА ВЫБРОСА АДРЕНАЛИНА ]</div>
+
+    <h1 class="display-4 toxic-title">Научно-испытательный комплекс...</h1>
+
+    <div class="quest-subtitle">ПЕРФОРМАНС: «ВКУС РИСКА» (МОСКВА)</div>
+
+
+    <p class="report-text">
+        Мы поможем вам побороть все ваши фобии и почувствовать весь спектр эмоций от наших испытаний. 
+        Готовы ли вы переступить порог лаборатории доктора Адама?
+    </p>
+
+    <!-- Блок выбора фобий -->
+    <div class="phobia-container">
+        <h3 class="phobia-title">Выбор протокола изоляции:</h3>
+
+        <div class="phobia-options">
+            <label class="phobia-label">
+                <input type="radio" asp-for="SelectedPhobia" value="darkness" checked />
+                <span>Ахлуофобия (Панический страх полной темноты)</span>
+            </label>
+
+            <label class="phobia-label">
+                <input type="radio" asp-for="SelectedPhobia" value="claustrophobia" />
+                <span>Клаустрофобия (Ограниченные пространства и лабиринты)</span>
+            </label>
+
+            <label class="phobia-label">
+                <input type="radio" asp-for="SelectedPhobia" value="actors" />
+                <span>Коулрофобия и тактильный контакт (Максимальный уровень взаимодействия)</span>
+            </label>
+        </div>
+
+        <button type="submit" class="btn btn-risk w-100 mt-2" onclick="processSelection()">
+            Подтвердить участие в эксперименте
+        </button>
+    </div>
+
+
+<!-- Сюжетный баннер: Досье -->
+<div class="performance-container" style="margin-top: 30px; text-align: left; border-color: #ff4d4d;">
+    <span style="background: #ff4d4d; color: #000; padding: 2px 10px; font-weight: bold; font-size: 0.8rem; font-family: monospace;">
+        СЕКРЕТНО // ЛОГ-014
+    </span>
+    <h2 style="color: #ff4d4d; margin-top: 15px; font-size: 1.5rem; text-transform: uppercase; font-family: monospace;">
+        Инцидент в лаборатории доктора Адама
+    </h2>
+    <p style="color: #c5c6c7; font-size: 1rem; line-height: 1.6; font-family: monospace;">
+        Испытательный комплекс разрабатывал инновационный препарат для стимуляции мозга. 
+        Препарат вызвал необратимые побочные эффекты: <span style="color: #ff4d4d;">агрессию, злобу и полное безумие</span>. 
+        Ученый ввел дозу себе и ассистенту. Связь с комплексом потеряна. 
+        Ваша группа — это новая партия «подопытных».
+    </p>
+</div>
+
+<!-- Блок масштаба комплекса -->
+<div class="features-grid">
+    <div class="feature-card">
+        <span class="card-number">600 м²</span>
+        <p style="color: #45a29e; font-size: 0.9rem; margin: 0; font-family: monospace;">Огромный бункер: 2 этажа и 3 уровня высоты</p>
+    </div>
+    <div class="feature-card">
+        <span class="card-number">25+</span>
+        <p style="color: #45a29e; font-size: 0.9rem; margin: 0; font-family: monospace;">Уникальных игровых комнат и ловушек фобий</p>
+    </div>
+    <div class="feature-card">
+        <span class="card-number">1-16</span>
+        <p style="color: #45a29e; font-size: 0.9rem; margin: 0; font-family: monospace;">Игроков могут проходить квест одновременно</p>
+    </div>
+</div>
+<!-- РАЗДЕЛ: ЗОНЫ ИСПЫТАНИЙ -->
+<div class="performance-container" style="margin-top: 30px;" id="locations">
+
+    <h3 style="color: #66fcf1; font-size: 1.3rem; text-transform: uppercase; margin-bottom: 25px; text-align: center; font-weight: bold;">
+        Объекты исследовательского комплекса
+    </h3>
+
+    <div class="gallery-grid">
+        <!-- Комната 1 -->
+        <div class="gallery-item">
+            <img src="https://taste-risk.ru" alt="Локация квеста Вкус Риска" onerror="this.src='https://unsplash.com';">
+            <div class="gallery-desc">
+                <h4>Сектор изоляции</h4>
+                <p>25 интерактивных комнат, где каждый угол таит опасность.</p>
+            </div>
+        </div>
+
+        <!-- Комната 2 -->
+        <div class="gallery-item">
+            <img src="https://taste-risk.ru" alt="Лаборатория доктора Адама" onerror="this.src='https://unsplash.com';">
+            <div class="gallery-desc">
+                <h4>Лаборатория Адама</h4>
+                <p>Место создания смертельного препарата. Приборы все еще работают.</p>
+            </div>
+        </div>
+
+        <!-- Комната 3 -->
+        <div class="gallery-item">
+            <img src="https://taste-risk.ru" alt="Актеры перформанса" onerror="this.src='https://unsplash.com';">
+            <div class="gallery-desc">
+                <h4>Субъекты эксперимента</h4>
+                <p>Они не знают жалости. Уровень контакта вы определяете сами.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Блок калькулятора стоимости -->
+    <div class="performance-container calculator-box">
+        <h3 class="calculator-title">Рассчитать стоимость протокола</h3>
+
+        <form method="get" class="calculator-form">
+            <label class="calculator-label">Количество испытуемых (от 2 до 16):</label>
+            <input type="number" asp-for="PlayersCount" min="2" max="16" class="calculator-input">
+            <button type="submit" class="btn btn-risk btn-calc">Рассчитать</button>
+        </form>
+
+        <div class="calculator-result">
+            Итоговая стоимость: <span class="price-highlight">@Model.TotalPrice ₽</span>
+        </div>
+    </div>
+
+<!-- РАЗДЕЛ: ОТЗЫВЫ ИСПЫТУЕМЫХ -->
+<div class="performance-container" style="margin-top: 30px;" id="reviews">
+
+    <h3 style="color: #66fcf1; font-size: 1.3rem; text-transform: uppercase; margin-bottom: 25px; text-align: center; font-weight: bold;">
+        Протоколы впечатлений (Отзывы)
+    </h3>
+
+    <!-- Форма добавления отзыва -->
+    <form method="post" asp-page-handler="Review" style="border: 1px dashed #45a29e; padding: 20px; background: rgba(102, 252, 241, 0.01); margin-bottom: 30px;">
+        <h4 style="color: #66fcf1; font-size: 1rem; text-transform: uppercase; margin-bottom: 15px;">Оставить свой отчет об испытании:</h4>
+
+        <div style="display: flex; gap: 15px; margin-bottom: 15px; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 200px;">
+                <label style="color: #c5c6c7; display: block; margin-bottom: 5px; font-size: 0.85rem;">Ваш позывной / Имя:</label>
+                <input type="text" asp-for="NewName" required style="width: 100%; background: #0b0c10; color: #fff; border: 1px solid #1f2833; padding: 8px;">
+            </div>
+            <div style="width: 150px;">
+                <label style="color: #c5c6c7; display: block; margin-bottom: 5px; font-size: 0.85rem;">Уровень страха (1-5):</label>
+                <select asp-for="NewRating" style="width: 100%; background: #0b0c10; color: #ff4d4d; font-weight: bold; border: 1px solid #1f2833; padding: 8px;">
+                    <option value="5">🔥 🔥 🔥 🔥 🔥</option>
+                    <option value="4">🔥 🔥 🔥 🔥</option>
+                    <option value="3">🔥 🔥 🔥</option>
+                    <option value="2">🔥 🔥</option>
+                    <option value="1">🔥</option>
+                </select>
+            </div>
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="color: #c5c6c7; display: block; margin-bottom: 5px; font-size: 0.85rem;">Детали эксперимента (Ваш отзыв):</label>
+            <textarea asp-for="NewComment" rows="3" required style="width: 100%; background: #0b0c10; color: #fff; border: 1px solid #1f2833; padding: 8px; resize: none;"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-risk" style="padding: 5px 20px; font-size: 0.9rem; width: 100%;">Отправить отчет в базу НИК</button>
+    </form>
+
+    <!-- Вывод отзывов из C# через цикл -->
+    <div class="reviews-list">
+        @foreach (var review in ВАШ_ПРОЕКТ.Pages.IndexModel.ReviewsList)
+
+
+        {
+            <div class="review-item" style="border-bottom: 1px solid #1f2833; padding: 15px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <span style="color: #66fcf1; font-weight: bold;">@review.Name</span>
+                    <span style="color: #45a29e; font-size: 0.8rem;">@review.Date</span>
+                </div>
+                <div style="color: #ff4d4d; margin-bottom: 8px; font-size: 0.9rem;">
+                    Оценка:
+                    @for (int i = 0; i < review.Rating; i++)
+                    {
+                        <span>🔥</span>
+                    }
+                </div>
+                <p style="color: #c5c6c7; font-size: 0.9rem; margin: 0; line-height: 1.5;">@review.Comment</p>
+            </div>
+        }
+    </div>
+</div>

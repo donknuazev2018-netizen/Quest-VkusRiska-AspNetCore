@@ -1,0 +1,422 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0b0c10 !important;
+    color: #c5c6c7;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+/* Общие настройки для хоррор-атмосферы */
+body {
+    background-color: #0b0c10; /* Глубокий темно-серый, почти черный */
+    color: #c5c6c7; /* Блеклый серый текст */
+    font-family: 'Courier New', Courier, monospace; /* Программистский/научный шрифт */
+}
+
+/* Контейнер перформанса */
+.performance-container {
+    border: 1px solid #1f2833;
+    background: radial-gradient(circle, #1f2833 0%, #0b0c10 100%);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(102, 252, 241, 0.1); /* Легкое неоновое свечение */
+    margin-top: 50px;
+}
+
+/* Кинематографичный ядовитый или кровавый акцент */
+.toxic-title {
+    color: #66fcf1; /* Электрический бирюзовый (цвет экранов приборов) */
+    text-shadow: 0 0 10px rgba(102, 252, 241, 0.5);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Стилизация абзаца под отчет */
+.report-text {
+    font-size: 1.2rem;
+    color: #45a29e;
+    margin-top: 20px;
+}
+
+/* Хоррор-кнопка */
+.btn-risk {
+    background-color: transparent;
+    color: #ff4d4d; /* Кроваво-красный */
+    border: 2px solid #ff4d4d;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+    .btn-risk:hover {
+        background-color: #ff4d4d;
+        color: #000;
+        box-shadow: 0 0 15px #ff4d4d;
+    }
+/* Эффект мигания неоновой вывески */
+@keyframes flicker {
+    0%, 18%, 22%, 25%, 53%, 57%, 100% {
+        text-shadow: 0 0 10px rgba(102, 252, 241, 0.6), 0 0 20px rgba(102, 252, 241, 0.4);
+        opacity: 1;
+    }
+
+    20%, 24%, 55% {
+        text-shadow: none;
+        opacity: 0.3;
+    }
+}
+
+/* Применяем анимацию к нашему классу заголовка */
+.toxic-title {
+    animation: flicker 4s infinite alternate;
+}
+/* Сетка для карточек */
+.features-grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    justify-content: space-between;
+}
+/* Сама хоррор-карточка */
+.feature-card {
+    flex: 1;
+    background: #0b0c10;
+    border: 1px solid #45a29e;
+    padding: 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+    /* Эффект при наведении (карточка начинает зловеще светиться бирюзовым) */
+    .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0 15px rgba(102, 252, 241, 0.4);
+        border-color: #66fcf1;
+    }
+
+.card-number {
+    font-size: 2rem;
+    color: #66fcf1;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+/* Общие настройки для хоррор-атмосферы */
+body {
+    background-color: #0b0c10 !important; /* Глубокий черный фон */
+    color: #c5c6c7;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Контейнер перформанса */
+.performance-container {
+    border: 1px solid #1f2833;
+    background: radial-gradient(circle, #1f2833 0%, #0b0c10 100%);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(102, 252, 241, 0.1);
+}
+
+/* Эффект мигания неоновой вывески */
+@keyframes flicker {
+    0%, 18%, 22%, 25%, 53%, 57%, 100% {
+        text-shadow: 0 0 10px rgba(102, 252, 241, 0.6), 0 0 20px rgba(102, 252, 241, 0.4);
+        opacity: 1;
+    }
+
+    20%, 24%, 55% {
+        text-shadow: none;
+        opacity: 0.3;
+    }
+}
+
+.toxic-title {
+    color: #66fcf1; /* Бирюзовый цвет неонового прибора */
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    animation: flicker 4s infinite alternate;
+}
+
+.report-text {
+    font-size: 1.2rem;
+    color: #45a29e;
+    margin-top: 20px;
+}
+
+/* Хоррор-кнопка */
+.btn-risk {
+    background-color: transparent;
+    color: #ff4d4d; /* Кроваво-красный */
+    border: 2px solid #ff4d4d;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+    .btn-risk:hover {
+        background-color: #ff4d4d;
+        color: #000;
+        box-shadow: 0 0 15px #ff4d4d;
+    }
+
+/* Сетка для карточек */
+.features-grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    justify-content: space-between;
+}
+
+.feature-card {
+    flex: 1;
+    background: #0b0c10;
+    border: 1px solid #45a29e;
+    padding: 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+    .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0 15px rgba(102, 252, 241, 0.4);
+        border-color: #66fcf1;
+    }
+
+.card-number {
+    font-size: 2rem;
+    color: #66fcf1;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+/* Фикс для главного контейнера ASP.NET шаблона, чтобы ограничить ширину сайта */
+.container {
+    max-width: 960px !important;
+    margin: 0 auto !important;
+}
+
+/* Кастомный хоррор-скроллбар (полоса прокрутки браузера) */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0b0c10; /* Фон полосы */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1f2833; /* Цвет бегунка */
+    border: 1px solid #45a29e;
+    border-radius: 5px;
+}
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: #ff4d4d; /* При наведении бегунок становится кроваво-красным */
+        box-shadow: 0 0 10px #ff4d4d;
+    }
+/* Сетка галереи */
+.gallery-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+/* Элемент галереи */
+.gallery-item {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #1f2833;
+    border-radius: 5px;
+    background: #000;
+}
+
+    /* Сама фотография */
+    .gallery-item img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        opacity: 0.6;
+        filter: grayscale(80%);
+        transition: all 0.5s ease;
+    }
+
+/* Описание при наведении */
+.gallery-desc {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(transparent, #0b0c10 85%);
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+    .gallery-desc h4 {
+        color: #66fcf1;
+        font-size: 1.1rem;
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+
+    .gallery-desc p {
+        color: #c5c6c7;
+        font-size: 0.8rem;
+        margin: 0;
+    }
+
+/* Эффект наведения: фото оживает, уходит серость, появляется неоновое свечение */
+.gallery-item:hover img {
+    opacity: 0.9;
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+
+.gallery-item:hover {
+    border-color: #66fcf1;
+    box-shadow: 0 0 15px rgba(102, 252, 241, 0.3);
+}
+.system-status {
+    color: #ff4d4d;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-family: monospace;
+}
+
+.quest-subtitle {
+    color: #66fcf1;
+    font-size: 1.5rem;
+    margin: 15px 0;
+    font-weight: bold;
+    font-family: monospace;
+}
+.phobia-container {
+    margin: 40px auto 0 auto;
+    max-width: 500px;
+    text-align: left;
+    border: 1px dashed #ff4d4d;
+    padding: 20px;
+    background: rgba(255, 77, 77, 0.05);
+}
+
+.phobia-title {
+    color: #ff4d4d;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    text-align: center;
+    font-family: monospace;
+}
+
+.phobia-label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    cursor: pointer;
+    color: #45a29e;
+    font-family: monospace;
+}
+
+    .phobia-label input[type="radio"] {
+        margin-right: 10px;
+    }
+
+.phobia-options .phobia-label:last-child {
+    margin-bottom: 20px; /* Больший отступ перед кнопкой */
+}
+.calculator-box {
+    margin-top: 30px;
+    background: rgba(102, 252, 241, 0.02) !important;
+}
+
+.calculator-title {
+    color: #66fcf1;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-family: monospace;
+}
+
+.calculator-form {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator-label {
+    color: #c5c6c7;
+    font-family: monospace;
+}
+
+.calculator-input {
+    background: #0b0c10;
+    color: #66fcf1;
+    border: 1px solid #45a29e;
+    padding: 5px;
+    width: 70px;
+    text-align: center;
+    font-family: monospace;
+}
+
+.btn-calc {
+    margin: 0 !important;
+    padding: 5px 20px !important;
+    font-size: 0.9rem !important;
+}
+
+.calculator-result {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    color: #fff;
+    font-family: monospace;
+    text-align: center;
+}
+
+.price-highlight {
+    color: #ff4d4d;
+    font-weight: bold;
+}
